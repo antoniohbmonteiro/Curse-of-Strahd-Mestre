@@ -3,5 +3,6 @@
   "theme": "system",
   "enabledCssSnippets": [
     "cos-recaps"
-  ]
+  ],
+  "showRibbon": true
 }
