@@ -13,6 +13,8 @@ Missões criadas para os personagens e para consequências da sua mesa.
 
 - [[13_Missoes_Custom/Missao - O Chamado do Dhampyr/Missao - O Chamado do Dhampyr - Hub]]
 
+- [[13_Missoes_Custom/Missao - A Cacada Invertida/Missao - A Cacada Invertida - Hub|Missão - A Caçada Invertida]] — Kael, investigação em Tser Pool (rascunho)
+
 ## Regra de organização
 
 - Missão custom com várias cenas fica em pasta própria.
