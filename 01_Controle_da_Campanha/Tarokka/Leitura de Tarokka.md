@@ -43,17 +43,60 @@ dg-publish: false
 
 **Para consultar depois:** cada carta tem um bloco recolhido **“📜 Presságio puro”**, com apenas o núcleo profético da fala de Madame Eva, sem apartes nem encenação. Abra para copiar para o recap ou reler a profecia se os jogadores perguntarem. O bloco anterior é a **versão encenada**; não leia as duas versões em sequência.
 
+## Recepção — antes das cartas
+
+> [!note] Direção para o mestre
+> Madame Eva oferece uma leitura a todos os grupos de aventureiros que passam pelo acampamento. Seus sonhos recorrentes mostram estrangeiros capazes de mudar o destino de Baróvia, mas nunca seus rostos. Ela não sabe se este grupo é o que procura. Não existe garantia de vitória, sobrevivência ou destino imutável.
+>
+> Comece com hospitalidade e curiosidade; deixe a solenidade surgir apenas durante a leitura. A cena é independente dos favores pedidos por [[Dragomir]].
+>
+> **Perguntas inesperadas:** [[Madam Eva#O que Madame Eva sabe|O que Madame Eva sabe — consulta rápida]].
+
+*O interior da tenda está quente demais. Há cheiro de chá forte, cera derretida e madeira úmida. Ao perceber a chegada dos aventureiros, a velha senhora abre um sorriso e indica os assentos ao redor da mesa.*
+
+> [!recite] Madame Eva — boas-vindas
+> “Ora, ora… rostos novos! Entrem, meus queridos. Sentem-se. A estrada já deve ter castigado bastante suas pernas.”
+>
+> “Aceitam um pouco de chá?”
+
+**Pausa para roleplay:** permita que se apresentem, expliquem por que vieram, contem sobre a estrada ou façam perguntas. Eva escuta antes de oferecer a leitura.
+
+*Após a conversa, Madame Eva repousa as mãos sobre uma antiga caixa de madeira.*
+
+> [!recite] Madame Eva — o convite
+> “Há muitos anos tenho o mesmo sonho. Vejo estrangeiros caminhando por estas terras. Vejo seus feitos, suas escolhas… mas nunca seus rostos.”
+>
+> “Já conheci muitos aventureiros. Alguns chegaram cheios de coragem. Outros, cheios de medo. Poucos tiveram a oportunidade de se despedir de mim.”
+>
+> “Talvez vocês tenham mais sorte.”
+>
+> *Ela abre a caixa, revelando o antigo baralho.*
+>
+> “Digam-me, meus queridos… gostariam de conhecer o que o destino pode lhes reservar?”
+
+**Aguarde a resposta.** A leitura é gratuita e voluntária. Caso recusem, Eva aceita a escolha e deixa o convite aberto, sem impedi-los de partir ou explorar o acampamento.
+
+> [!note]- Perguntas sobre o convite
+> - **Somos os aventureiros do seu sonho?** — “Talvez. Já me enganei antes.”
+> - **O que aconteceu com os outros?** — “Alguns desafiaram o Diabo. Outros tentaram fugir dele. Baróvia guarda os ossos de muitos.”
+> - **O futuro pode mudar?** — “Se não pudesse, de que serviria conhecê-lo?”
+> - **Por que nos ajudar?** — “Porque ainda acredito que esta terra pode conhecer dias melhores.”
+> - **E se morrermos?** — “Então continuarei esperando.”
+> - **Quanto custa?** — “Nada. Também procuro respostas, meus queridos.”
+
+---
+
 ## Abertura — o silêncio das cartas
 
 > [!note] Direção para o mestre
 > A fala pública está nos blocos de **narração**; o *itálico* descreve gestos, pausas e mudanças no ambiente. Comece com Madame Eva quase acolhedora. Cada carta revela algo que a intriga ou perturba. **Deixe os silêncios acontecerem:** não anuncie as respostas antes de virar a carta.
 
-*O interior da tenda está quente demais. Há cheiro de chá forte, cera derretida e madeira úmida. Madame Eva recebe os aventureiros com um sorriso ligeiramente divertido e pede que se aproximem. Ela retira o baralho de uma caixa antiga. Suas mãos, marcadas pela idade, ficam surpreendentemente firmes ao tocar as cartas.*
+*Quando os aventureiros aceitam a leitura, Madame Eva retira o baralho da caixa. Suas mãos, marcadas pela idade, ficam surpreendentemente firmes ao tocar as cartas.*
 
 *Sem olhar, separa dois montes. Apaga uma das velas com os dedos. O ruído da chuva parece vir de muito longe.*
 
 > [!recite] Madame Eva — a abertura
-> “Ah… finalmente.”
+> “Muito bem, meus queridos. Vejamos o que as cartas têm a dizer.”
 >
 > “Há tantos caminhos que poderiam ter tomado. Tantas noites em que poderiam ter morrido. E, ainda assim… aqui estão vocês, diante de mim.”
 >
@@ -65,7 +108,7 @@ dg-publish: false
 >
 > *Ela toca o monte menor e hesita.*
 >
-> “E a última… a última mostrará onde os caminhos de vocês e os dele irão se cruzar.”
+> “E a última… a última mostrará onde os caminhos de vocês e os dele poderão se cruzar.”
 >
 > *O sorriso desaparece.*
 >
@@ -466,6 +509,10 @@ dg-publish: false
 > - **“Onde ficam esses lugares?”** — “Ouçam as histórias de Baróvia. Os mortos dão pistas até quando ninguém pergunta.”
 >
 > Não revelar a identidade do aliado, o segredo de Yann nem as salas do castelo. A quinta carta não garante vitória.
+
+## Perguntas depois da leitura
+
+Para perguntas sobre Strahd, vampiros, Vistani, Brumas, Ireena, religião, outras localidades ou os ataques ao acampamento, consulte [[Madam Eva#O que Madame Eva sabe|O que Madame Eva sabe]]. A seção separa informação de mestre, respostas públicas e segredos reservados.
 
 ## Referência rápida — desdobramentos futuros
 
